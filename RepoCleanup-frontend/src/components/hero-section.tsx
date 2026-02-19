@@ -29,7 +29,7 @@ export function Hero() {
             <div className="flex flex-col items-center gap-6 pb-8 text-center">
               <motion.h1
                 ref={fadeInRef}
-                className="text-balance bg-gradient-to-br from-black from-30% to-black/60 bg-clip-text py-6 text-4xl font-extrabold leading-none tracking-tighter text-transparent dark:from-white dark:to-white/40 sm:text-6xl md:text-7xl lg:text-8xl"
+                className="text-balance bg-gradient-to-br from-black from-30% to-black/60 bg-clip-text py-6 text-4xl font-extrabold leading-none tracking-tighter text-transparent dark:from-white dark:to-white/40 sm:text-4xl md:text-5xl lg:text-6xl"
                 animate={fadeInInView ? "animate" : "initial"}
                 variants={fadeUpVariants}
                 initial={false}
@@ -40,7 +40,7 @@ export function Hero() {
                   type: "spring",
                 }}
               >
-                Repo <br /> Cleanup <br />
+                Machine Learning Based Spam Issues Classifier
               </motion.h1>
 
               <motion.p
@@ -58,10 +58,10 @@ export function Hero() {
                 Automatically identify and mark spam issues in your GitHub repos
                 with the
               </motion.p>
-              <SparklesText
+              {/* <SparklesText
                 text="power of ML."
                 colors={{ first: "#A07CFE", second: "#4EB6C1" }}
-              />
+              /> */}
             </div>
           </div>
         </div>

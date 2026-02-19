@@ -15,7 +15,10 @@ import { useIssues } from "@/context/IssuesContext";
 import React, { useState } from "react";
 import { useRouter } from "next/navigation";
 import ClassifiedIssues from "./classified-issues";
+// import { promisify } from "util";
+// import {exec} from "child_process";
 
+// const execAsync = promisify(exec);
 async function fetchRepoIssues(inputUrl: string) {
   const url = new URL(inputUrl);
   const [, owner, repo] = url.pathname.split("/");
@@ -24,7 +27,34 @@ async function fetchRepoIssues(inputUrl: string) {
     `https://api.github.com/repos/${owner}/${repo}/issues?per_page=100`,
   );
   return response;
+
+
+  //  try {
+  //   // --json allows you to specify exactly which fields you want
+  //   const fields = "number,title,state,createdAt,author";
+  //   const command = `gh issue list --repo ${owner}/${repo} --limit 30 --json ${fields}`;
+    
+  //   const { stdout } = await execAsync(command);
+    
+    // return { success: true, issues: JSON.parse(stdout) };
+  //   return {
+  //     ok: true,
+  //     status: 200,
+  //     json: async () => JSON.parse(stdout),
+  //     text: async () => stdout,
+  //   };;
+  // } catch (error: any) {
+  //   console.error("GH CLI Error:", error.message);
+  //   return {ok: false,
+  //     status: 500,
+  //     json: async () => ({ error: error.message }),
+  //     text: async () => error.message,};
+  // }
+
+
 }
+
+
 
 type GithubUrlFormProps = {
   className?: string;
