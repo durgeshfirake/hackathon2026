@@ -1,0 +1,17 @@
+pandas
+numpy
+python-dotenv
+fastapi
+scikit-learn
+uvicorn
+jupyter
+ipykernel
+notebook
+matplotlib
+scipy
+seaborn
+requests
+mlflow
+gradio
+nltk
+python-multipart
